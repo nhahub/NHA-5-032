@@ -1,3 +1,4 @@
+![alt text](infograph.png)
 # Creator Square — Multi-Platform Creator Analytics & Medallion Data Pipeline
 
 **Creator Square** is a web-based analytics platform for content creators. It connects YouTube, Facebook, Instagram, and TikTok (or demo data, or a CSV upload), cleans the collected data through a **Bronze → Silver → Gold (Medallion)** pipeline, and presents it in one interactive dashboard.
@@ -7,7 +8,7 @@
 The project was developed by **Team NHA-5-032** (group code **ALX5_AIS_S3**) as part of the Digital Egypt Pioneers Initiative (DEPI), track *AI, Data Science and Software Engineering*, under instructor **Mohamed Hamed**.
 
 **Live site:** [abdallazidan.pythonanywhere.com](https://abdallazidan.pythonanywhere.com), hosted on PythonAnywhere.
-
+![alt text](<landing page.png>)
 The repository contains a single Flask application (backend, ETL pipeline, analytics engine, and front-end templates) backed by a SQLite database.
 
 ---
