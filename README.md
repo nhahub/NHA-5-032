@@ -1,5 +1,5 @@
+<img width="1450" height="963" alt="infograph" src="https://github.com/user-attachments/assets/fa58e106-f481-4bce-a22a-e3e5455d672e" />
 
-<img width="1449" height="966" alt="infograph" src="https://github.com/user-attachments/assets/0db25b34-96bf-4736-82c2-3be371a59de0" />
 
 # Creator Square — Multi-Platform Creator Analytics & Medallion Data Pipeline
 
